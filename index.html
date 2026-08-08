@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerangka hitung umur sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="history-panel">
+            <h2>Riwayat hitungan</h2>
+            <ul id="daftarHistory"></ul>
+        </div>
+
+        <div class="card">
+            <h1>Hitung umur sederhana</h1>
+            <img id="previewGambar" src="https://picsum.photos/300/200" alt="gambar random" class="gambar-random">
+
+            <div class="upload-area">
+                <input type="file" id="inputFoto" accept="image/*" onchange="gantiGambar(event)" style="display: none;">
+                <button type="button" class="btn-upload" onclick="document.getElementById('inputFoto').click()">Upload Foto</button>
+            </div>
+
+            <button type="button" onclick="hitungUmur()">Hitung umur</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
